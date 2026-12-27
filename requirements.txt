@@ -1,0 +1,4 @@
+# Optional dependencies for the native editor and simulator.
+frida>=17.24.3,<18
+# Native screenshot and recording.
+Pillow>=11.2.1,<13

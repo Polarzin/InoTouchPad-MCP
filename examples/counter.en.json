@@ -1,0 +1,24 @@
+{
+  "minimal": false,
+  "edits": [
+    {
+      "id": 101,
+      "properties": {
+        "styleSheet": "QSSLineEdit { color: #17334A; background-color: #F5F7F8; border: 0px; }"
+      }
+    },
+    {
+      "id": 102,
+      "properties": {
+        "styleSheet": "QSSLineEdit { color: #17334A; background-color: #FFFFFF; border: 2px solid #597689; }"
+      }
+    },
+    {
+      "id": 103,
+      "text": "Add one",
+      "properties": {
+        "styleSheet": "QSSButton { color: #FFFFFF; background-color: #03685E; } QSSButton:pressed { background-color: #014B44; } QSSButton:disabled { color: #465A66; background-color: #D6E0E5; }"
+      }
+    }
+  ]
+}

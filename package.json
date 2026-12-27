@@ -1,0 +1,16 @@
+{
+  "name": "inotouchpad-hmi-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Native InoTouchPad HMI authoring and simulator MCP",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/mcp.test.mjs tests/native-design.test.mjs tests/counter-language.test.mjs"
+  },
+  "engines": { "node": ">=18.14.1" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "zod": "3.25.76"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "operation": "apply",
+  "project": "CounterLab",
+  "tags": [
+    {
+      "name": "Counter",
+      "type": "Int16"
+    },
+    {
+      "name": "Entry",
+      "type": "Int16"
+    }
+  ],
+  "pages": [
+    {
+      "number": 1,
+      "controls": [
+        {
+          "name": "CounterTitle",
+          "type": "text",
+          "rect": [
+            54,
+            42,
+            470,
+            50
+          ],
+          "text": "计数器 · 功能验证",
+          "style": {
+            "color": "#17354a",
+            "size": 25,
+            "bold": true
+          }
+        },
+        {
+          "name": "CounterValue",
+          "type": "number",
+          "rect": [
+            54,
+            160,
+            220,
+            60
+          ],
+          "tag": "Counter",
+          "mode": "display",
+          "digits": 6,
+          "style": {
+            "fill": "#e3efed",
+            "color": "#183d47",
+            "size": 24
+          }
+        },
+        {
+          "name": "AddOne",
+          "type": "button",
+          "rect": [
+            330,
+            160,
+            200,
+            60
+          ],
+          "text": "计数加一",
+          "click": {
+            "action": "increase",
+            "tag": "Counter"
+          },
+          "style": {
+            "fill": "#006b60",
+            "color": "#ffffff",
+            "size": 20
+          }
+        },
+        {
+          "name": "ToEntry",
+          "type": "button",
+          "rect": [
+            565,
+            370,
+            180,
+            56
+          ],
+          "text": "输入页  ›",
+          "click": {
+            "action": "navigate",
+            "page": 2
+          },
+          "style": {
+            "fill": "#26485a",
+            "color": "#ffffff",
+            "size": 18
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "create": true,
+      "controls": [
+        {
+          "name": "EntryTitle",
+          "type": "text",
+          "rect": [
+            54,
+            42,
+            430,
+            50
+          ],
+          "text": "输入 · 数值回读",
+          "style": {
+            "color": "#17354a",
+            "size": 25,
+            "bold": true
+          }
+        },
+        {
+          "name": "EntryInput",
+          "type": "number",
+          "rect": [
+            54,
+            160,
+            220,
+            60
+          ],
+          "tag": "Entry",
+          "mode": "input",
+          "digits": 6,
+          "style": {
+            "fill": "#ffffff",
+            "color": "#17354a",
+            "size": 22,
+            "border": "#006b60"
+          }
+        },
+        {
+          "name": "ValueEcho",
+          "type": "number",
+          "rect": [
+            330,
+            160,
+            200,
+            60
+          ],
+          "tag": "Counter",
+          "mode": "display",
+          "digits": 6,
+          "style": {
+            "fill": "#e3efed",
+            "color": "#183d47",
+            "size": 24
+          }
+        },
+        {
+          "name": "ToCounter",
+          "type": "button",
+          "rect": [
+            565,
+            370,
+            180,
+            56
+          ],
+          "text": "返回计数页",
+          "click": {
+            "action": "navigate",
+            "page": 1
+          },
+          "style": {
+            "fill": "#26485a",
+            "color": "#ffffff",
+            "size": 18
+          }
+        }
+      ]
+    }
+  ]
+}
